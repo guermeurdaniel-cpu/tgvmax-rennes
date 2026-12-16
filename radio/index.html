@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Radio</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Radio">
+<meta name="theme-color" content="#14121a">
+<link rel="apple-touch-icon" id="icone" href="data:image/png;base64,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">
+<link rel="manifest" href="manifest.json">
+<style>
+  :root { --fond:#14121a; --carte:#211e2a; --texte:#f3f0f7; --gris:#9a94a8; }
+  * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  html,body { margin:0; background:var(--fond); color:var(--texte);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
+  body { padding:calc(env(safe-area-inset-top) + 14px) 14px calc(env(safe-area-inset-bottom) + 110px); }
+  header { display:flex; align-items:center; justify-content:space-between; margin:0 2px 14px; }
+  h1 { font-size:26px; margin:0; font-weight:700; letter-spacing:.3px; }
+  .bouton-texte { background:none; border:0; color:var(--gris); font-size:15px; padding:6px 4px; }
+  .grille { display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:12px; }
+  .tuile { position:relative; aspect-ratio:1/1; border-radius:20px; border:0; padding:14px;
+    color:#fff; text-align:left; display:flex; flex-direction:column; justify-content:flex-end;
+    font:inherit; overflow:hidden; box-shadow:0 4px 14px rgba(0,0,0,.35);
+    transition:transform .12s ease; user-select:none; -webkit-user-select:none; }
+  .tuile:active { transform:scale(.96); }
+  .tuile .sigle { position:absolute; top:12px; left:14px; font-size:30px; font-weight:800; opacity:.95; }
+  .tuile .nom { font-size:17px; font-weight:700; line-height:1.15; }
+  .tuile .info { font-size:12.5px; opacity:.85; margin-top:3px; }
+  .tuile.joue { outline:3px solid #fff; outline-offset:-3px; }
+  .tuile .eq { position:absolute; top:16px; right:14px; display:none; gap:3px; align-items:flex-end; height:20px; }
+  .tuile.joue .eq { display:flex; }
+  .eq i { width:4px; background:#fff; border-radius:2px; animation:eq 1s ease-in-out infinite; }
+  .eq i:nth-child(2){ animation-delay:-.3s } .eq i:nth-child(3){ animation-delay:-.6s }
+  @keyframes eq { 0%,100%{height:5px} 50%{height:20px} }
+  .tuile.charge .eq i { animation-duration:.35s; opacity:.6; }
+  .tuile .suppr { position:absolute; top:8px; right:8px; width:30px; height:30px; border-radius:50%;
+    background:rgba(0,0,0,.55); color:#fff; font-size:18px; line-height:30px; text-align:center; display:none; }
+  body.edition .tuile .suppr { display:block; }
+  body.edition .tuile .eq { display:none; }
+  body.edition .tuile { animation:tremble .25s ease-in-out infinite alternate; }
+  @keyframes tremble { from{transform:rotate(-1deg)} to{transform:rotate(1deg)} }
+  .ajout { background:var(--carte); color:var(--gris); align-items:center; justify-content:center;
+    text-align:center; box-shadow:none; border:2px dashed #3a3546; display:none; }
+  body.edition .ajout { display:flex; animation:none; }
+  .ajout span { font-size:44px; line-height:1; }
+
+  .lecteur { position:fixed; left:10px; right:10px; bottom:calc(env(safe-area-inset-bottom) + 10px);
+    background:rgba(33,30,42,.96); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px);
+    border-radius:18px; padding:12px 14px; display:flex; align-items:center; gap:12px;
+    box-shadow:0 6px 24px rgba(0,0,0,.5); transform:translateY(150%); transition:transform .25s ease; }
+  .lecteur.visible { transform:none; }
+  .lecteur .pastille { width:44px; height:44px; border-radius:12px; flex:none; display:flex;
+    align-items:center; justify-content:center; font-weight:800; font-size:15px; }
+  .lecteur .textes { flex:1; min-width:0; }
+  .lecteur .t1 { font-weight:700; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .lecteur .t2 { font-size:13px; color:var(--gris); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .lecteur button { width:48px; height:48px; border-radius:50%; border:0; background:#fff; color:#14121a;
+    display:flex; align-items:center; justify-content:center; flex:none; }
+  .lecteur svg { width:22px; height:22px; fill:currentColor; }
+
+  .panneau { position:fixed; inset:0; background:rgba(0,0,0,.6); display:none; z-index:10; }
+  .panneau.ouvert { display:block; }
+  .feuille { position:absolute; left:0; right:0; bottom:0; max-height:85vh; background:var(--carte);
+    border-radius:20px 20px 0 0; padding:16px 14px calc(env(safe-area-inset-bottom) + 16px);
+    display:flex; flex-direction:column; }
+  .feuille h2 { margin:0 0 10px; font-size:19px; display:flex; justify-content:space-between; align-items:center; }
+  .feuille input { width:100%; font-size:17px; padding:12px; border-radius:12px; border:1px solid #3a3546;
+    background:var(--fond); color:var(--texte); }
+  .resultats { overflow-y:auto; margin-top:10px; -webkit-overflow-scrolling:touch; }
+  .res { display:flex; align-items:center; gap:10px; padding:11px 4px; border-bottom:1px solid #2e2a38; }
+  .res .n { flex:1; min-width:0; } .res .n b { display:block; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .res .n small { color:var(--gris); }
+  .res button { border:0; border-radius:10px; padding:8px 12px; font-size:14px; font-weight:600; }
+  .res .essai { background:#3a3546; color:#fff; } .res .plus { background:#fff; color:#14121a; }
+  .msg { color:var(--gris); font-size:14px; padding:12px 4px; }
+  .toast { position:fixed; left:50%; top:calc(env(safe-area-inset-top) + 12px); transform:translate(-50%,-150%);
+    background:#3a3546; padding:10px 16px; border-radius:12px; font-size:14px; transition:transform .25s; z-index:20; max-width:90vw; }
+  .toast.visible { transform:translate(-50%,0); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Radio</h1>
+  <button class="bouton-texte" id="btnEdition">Modifier</button>
+</header>
+
+<div class="grille" id="grille"></div>
+
+<div class="lecteur" id="lecteur">
+  <div class="pastille" id="lecPastille"></div>
+  <div class="textes"><div class="t1" id="lecNom"></div><div class="t2" id="lecEtat"></div></div>
+  <button id="lecBouton" aria-label="Lecture / pause"></button>
+</div>
+
+<div class="panneau" id="panneau">
+  <div class="feuille">
+    <h2>Ajouter une radio <button class="bouton-texte" id="btnFermer">Fermer</button></h2>
+    <input id="champ" type="search" placeholder="Nom de la radio (ex. Radio Nova)" autocomplete="off">
+    <div class="resultats" id="resultats"><div class="msg">Tape au moins 3 lettres. La recherche se fait dans l'annuaire libre Radio Browser.</div></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<audio id="audio" preload="none"></audio>
+
+<script>
+(function () {
+  "use strict";
+
+  var RF = function (n) {
+    return ["https://icecast.radiofrance.fr/" + n + "-hifi.aac?id=radiofrance",
+            "https://icecast.radiofrance.fr/" + n + "-midfi.mp3?id=radiofrance"];
+  };
+
+  // Liste de départ. flux : adresses essayées dans l'ordre.
+  // cherche : nom donné à l'annuaire Radio Browser si toutes les adresses échouent.
+  var DEPART = [
+    { id: "inter",    nom: "France Inter",   sigle: "Inter", couleur: "#e2001a", flux: RF("franceinter") },
+    { id: "info",     nom: "franceinfo",     sigle: "info",  couleur: "#f2b400", flux: RF("franceinfo") },
+    { id: "culture",  nom: "France Culture", sigle: "Cult.", couleur: "#7b2a6e", flux: RF("franceculture") },
+    { id: "musique",  nom: "France Musique", sigle: "Mus.",  couleur: "#b5106f", flux: RF("francemusique") },
+    { id: "fip",      nom: "FIP",            sigle: "FIP",   couleur: "#e5007d", flux: RF("fip") },
+    { id: "fipjazz",  nom: "FIP Jazz",       sigle: "Jazz",  couleur: "#8a2be2", flux: RF("fipjazz") },
+    { id: "mouv",     nom: "Mouv'",          sigle: "Mouv",  couleur: "#3a3ad6", flux: RF("mouv") },
+    { id: "rtl",      nom: "RTL",            sigle: "RTL",   couleur: "#c8102e", cherche: "RTL",
+      flux: ["https://streamer-02.rtl.fr/rtl-1-44-128", "https://streamer-03.rtl.fr/rtl-1-44-128"] },
+    { id: "europe1",  nom: "Europe 1",       sigle: "E1",    couleur: "#0b3d91", cherche: "Europe 1",
+      flux: ["https://stream.europe1.fr/europe1.mp3"] },
+    { id: "rmc",      nom: "RMC",            sigle: "RMC",   couleur: "#1f2a44", cherche: "RMC",
+      flux: ["https://audio.bfmtv.com/rmcradio_128.mp3"] },
+    { id: "bfmbiz",   nom: "BFM Business",   sigle: "BFM",   couleur: "#00539b", cherche: "BFM Business",
+      flux: ["https://audio.bfmtv.com/bfmbusiness_128.mp3"] },
+    { id: "classique",nom: "Radio Classique",sigle: "Clas.", couleur: "#6b4f2a", cherche: "Radio Classique",
+      flux: ["https://radioclassique.ice.infomaniak.ch/radioclassique-high.mp3"] },
+    { id: "tsf",      nom: "TSF Jazz",       sigle: "TSF",   couleur: "#d4462e", cherche: "TSF Jazz",
+      flux: ["https://tsfjazz.ice.infomaniak.ch/tsfjazz-high.mp3"] },
+    { id: "nostalgie",nom: "Nostalgie",      sigle: "Nost.", couleur: "#c4122f", cherche: "Nostalgie",
+      flux: ["https://scdn.nrjaudio.fm/adwz2/fr/30601/mp3_128.mp3"] }
+  ];
+
+  var CLE_LISTE = "radio.liste.v1", CLE_RESOLU = "radio.resolu.v1", CLE_DERNIERE = "radio.derniere.v1";
+  var ANNUAIRES = ["https://de1.api.radio-browser.info", "https://de2.api.radio-browser.info",
+                   "https://nl1.api.radio-browser.info", "https://at1.api.radio-browser.info"];
+  var DELAI_ESSAI = 9000;
+
+  function lire(cle, defaut) {
+    try { var v = localStorage.getItem(cle); return v ? JSON.parse(v) : defaut; } catch (e) { return defaut; }
+  }
+  function ecrire(cle, val) { try { localStorage.setItem(cle, JSON.stringify(val)); } catch (e) {} }
+
+  var stations = lire(CLE_LISTE, null) || DEPART.slice();
+  var resolu = lire(CLE_RESOLU, {});     // id -> adresse trouvée dans l'annuaire
+  var audio = document.getElementById("audio");
+  var grille = document.getElementById("grille");
+  var courante = null, essais = [], indexEssai = 0, minuterie = null, enLecture = false;
+
+  var ICONE_PLAY = '<svg viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z"/></svg>';
+  var ICONE_PAUSE = '<svg viewBox="0 0 24 24"><path d="M6 4h4.5v16H6zM13.5 4H18v16h-4.5z"/></svg>';
+  var ICONE_ATTENTE = '<svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="2.2"/><circle cx="12" cy="12" r="2.2"/><circle cx="19" cy="12" r="2.2"/></svg>';
+
+  function $(id) { return document.getElementById(id); }
+
+  function toast(t) {
+    var el = $("toast"); el.textContent = t; el.classList.add("visible");
+    clearTimeout(toast.m); toast.m = setTimeout(function () { el.classList.remove("visible"); }, 2600);
+  }
+
+  function sigleDe(nom) {
+    var mots = nom.replace(/[^\wÀ-ÿ' ]/g, " ").trim().split(/\s+/);
+    if (mots.length === 1) return mots[0].slice(0, 5);
+    return mots.map(function (m) { return m[0]; }).join("").slice(0, 4).toUpperCase();
+  }
+
+  function couleurDe(texte) {
+    var h = 0; for (var i = 0; i < texte.length; i++) h = (h * 31 + texte.charCodeAt(i)) % 360;
+    return "hsl(" + h + ",62%,42%)";
+  }
+
+  // ---------- affichage ----------
+  function dessiner() {
+    grille.innerHTML = "";
+    stations.forEach(function (s) {
+      var b = document.createElement("button");
+      b.className = "tuile"; b.dataset.id = s.id;
+      b.style.background = "linear-gradient(145deg," + s.couleur + ", rgba(0,0,0,.35)), " + s.couleur;
+      b.innerHTML = '<div class="sigle"></div><div class="eq"><i></i><i></i><i></i></div>' +
+        '<div class="suppr">×</div><div class="nom"></div><div class="info"></div>';
+      b.querySelector(".sigle").textContent = s.sigle || sigleDe(s.nom);
+      b.querySelector(".nom").textContent = s.nom;
+      b.querySelector(".info").textContent = s.info || "En direct";
+      b.addEventListener("click", function () {
+        if (document.body.classList.contains("edition")) { retirer(s.id); return; }
+        basculer(s);
+      });
+      grille.appendChild(b);
+    });
+    var a = document.createElement("button");
+    a.className = "tuile ajout"; a.innerHTML = "<div><span>+</span><div>Ajouter</div></div>";
+    a.addEventListener("click", ouvrirPanneau);
+    grille.appendChild(a);
+    marquer();
+  }
+
+  function marquer() {
+    Array.prototype.forEach.call(grille.querySelectorAll(".tuile[data-id]"), function (t) {
+      var active = courante && t.dataset.id === courante.id;
+      t.classList.toggle("joue", !!(active && (enLecture || minuterie)));
+      t.classList.toggle("charge", !!(active && minuterie));
+    });
+    var lec = $("lecteur");
+    if (!courante) { lec.classList.remove("visible"); return; }
+    lec.classList.add("visible");
+    var p = $("lecPastille");
+    p.style.background = courante.couleur; p.style.color = "#fff";
+    p.textContent = (courante.sigle || sigleDe(courante.nom)).slice(0, 4);
+    $("lecNom").textContent = courante.nom;
+    $("lecEtat").textContent = minuterie ? "Connexion…" : (enLecture ? "En direct" : "En pause");
+    $("lecBouton").innerHTML = minuterie ? ICONE_ATTENTE : (enLecture ? ICONE_PAUSE : ICONE_PLAY);
+  }
+
+  // ---------- lecture ----------
+  function listeEssais(s) {
+    var l = [];
+    if (resolu[s.id]) l.push(resolu[s.id]);
+    (s.flux || []).forEach(function (u) { if (l.indexOf(u) < 0) l.push(u); });
+    return l;
+  }
+
+  function basculer(s) {
+    if (courante && courante.id === s.id && (enLecture || minuterie)) { arreter(); return; }
+    lancer(s);
+  }
+
+  function lancer(s) {
+    courante = s; ecrire(CLE_DERNIERE, s.id);
+    essais = listeEssais(s); indexEssai = 0;
+    if (!essais.length) { chercherPuisJouer(s); return; }
+    essayer();
+  }
+
+  function essayer() {
+    clearTimeout(minuterie);
+    var url = essais[indexEssai];
+    audio.src = url;
+    var p = audio.play();
+    if (p && p.catch) p.catch(function (e) { if (e && e.name === "NotAllowedError") { minuterie = null; enLecture = false; marquer(); } });
+    minuterie = setTimeout(echec, DELAI_ESSAI);
+    majSession(); marquer();
+  }
+
+  function echec() {
+    clearTimeout(minuterie); minuterie = null;
+    if (!courante) return;
+    indexEssai++;
+    if (indexEssai < essais.length) { essayer(); return; }
+    chercherPuisJouer(courante);
+  }
+
+  function chercherPuisJouer(s) {
+    var nom = s.cherche || s.nom;
+    minuterie = setTimeout(function () {}, 60000); marquer();
+    $("lecEtat").textContent = "Recherche d'un autre flux…";
+    rechercher(nom, 10).then(function (res) {
+      var deja = essais.slice();
+      var choix = trier(res, nom).filter(function (r) { return deja.indexOf(r.url) < 0; });
+      if (!choix.length) throw new Error("aucun");
+      resolu[s.id] = choix[0].url; ecrire(CLE_RESOLU, resolu);
+      if (!courante || courante.id !== s.id) return;
+      essais = choix.slice(0, 3).map(function (r) { return r.url; }); indexEssai = 0;
+      essayer();
+      toast("Nouveau flux trouvé pour " + s.nom);
+    }).catch(function () {
+      clearTimeout(minuterie); minuterie = null; enLecture = false;
+      audio.removeAttribute("src"); audio.load();
+      marquer(); $("lecEtat").textContent = "Indisponible pour le moment";
+      toast(s.nom + " : aucun flux ne répond");
+    });
+  }
+
+  function arreter() {
+    clearTimeout(minuterie); minuterie = null;
+    audio.pause(); audio.removeAttribute("src"); audio.load();   // coupe le téléchargement : on reprendra au direct
+    enLecture = false; marquer();
+  }
+
+  audio.addEventListener("playing", function () {
+    clearTimeout(minuterie); minuterie = null; enLecture = true;
+    if (courante && essais[indexEssai] && courante.flux && courante.flux.indexOf(essais[indexEssai]) < 0) {
+      resolu[courante.id] = essais[indexEssai]; ecrire(CLE_RESOLU, resolu);
+    }
+    marquer();
+  });
+  audio.addEventListener("error", function () { if (courante && audio.getAttribute("src")) echec(); });
+  audio.addEventListener("pause", function () { if (!minuterie) { enLecture = false; marquer(); } });
+  audio.addEventListener("waiting", function () { if (enLecture) $("lecEtat").textContent = "Mise en mémoire…"; });
+  audio.addEventListener("stalled", function () {
+    // flux coupé en cours d'écoute : on relance au bout de quelques secondes
+    if (!enLecture || !courante) return;
+    clearTimeout(audio.relance);
+    audio.relance = setTimeout(function () { if (audio.readyState < 3 && courante) lancer(courante); }, 6000);
+  });
+
+  $("lecBouton").addEventListener("click", function () {
+    if (!courante) return;
+    if (enLecture || minuterie) arreter(); else lancer(courante);
+  });
+
+  function majSession() {
+    if (!("mediaSession" in navigator) || !courante) return;
+    try {
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: courante.nom, artist: "En direct", album: "Radio",
+        artwork: [{ src: document.getElementById("icone").href, sizes: "180x180", type: "image/png" }]
+      });
+      navigator.mediaSession.setActionHandler("play", function () { lancer(courante); });
+      navigator.mediaSession.setActionHandler("pause", arreter);
+      navigator.mediaSession.setActionHandler("stop", arreter);
+      navigator.mediaSession.setActionHandler("nexttrack", function () { voisine(1); });
+      navigator.mediaSession.setActionHandler("previoustrack", function () { voisine(-1); });
+    } catch (e) {}
+  }
+
+  function voisine(sens) {
+    if (!courante) return;
+    var i = stations.findIndex(function (s) { return s.id === courante.id; });
+    lancer(stations[(i + sens + stations.length) % stations.length]);
+  }
+
+  // ---------- annuaire Radio Browser ----------
+  function rechercher(nom, limite) {
+    var q = "/json/stations/search?name=" + encodeURIComponent(nom) +
+      "&hidebroken=true&order=clickcount&reverse=true&limit=" + (limite || 20);
+    var i = 0;
+    function suivant() {
+      if (i >= ANNUAIRES.length) return Promise.reject(new Error("annuaire injoignable"));
+      var base = ANNUAIRES[i++];
+      var ctl = window.AbortController ? new AbortController() : null;
+      var t = setTimeout(function () { if (ctl) ctl.abort(); }, 6000);
+      return fetch(base + q, ctl ? { signal: ctl.signal } : {}).then(function (r) {
+        clearTimeout(t); if (!r.ok) throw new Error(r.status); return r.json();
+      }).then(function (l) {
+        return l.map(function (s) {
+          var u = (s.url_resolved || s.url || "").trim();
+          if (u.indexOf("http://") === 0) u = "https://" + u.slice(7);   // page en https : flux en https obligatoire
+          return { nom: (s.name || "").trim(), url: u, pays: s.countrycode || "", codec: s.codec || "",
+                   debit: s.bitrate || 0, clics: s.clickcount || 0 };
+        }).filter(function (s) { return s.url && !/\.(pls|m3u|asx)(\?|$)/i.test(s.url); });   // listes de lecture non jouables directement
+      }).catch(function () { clearTimeout(t); return suivant(); });
+    }
+    return suivant();
+  }
+
+  function norm(t) { return t.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]/g, ""); }
+
+  function trier(res, nom) {
+    var n = norm(nom);
+    return res.map(function (r) {
+      var m = norm(r.nom), score = 0;
+      if (m === n) score = 4;
+      else if (m === n + "fr" || m === n + "france" || m === n + "officiel") score = 3;
+      else if (m.indexOf(n) === 0 && !/^\d/.test(m.slice(n.length))) score = 2;   // « RTL » ≠ « RTL2 »
+      else if (m.indexOf(n) >= 0) score = 1;
+      if (r.pays === "FR") score += 0.5;
+      return { r: r, s: score };
+    }).filter(function (x) { return x.s >= 2; })
+      .sort(function (a, b) { return b.s - a.s || b.r.clics - a.r.clics; })
+      .map(function (x) { return x.r; });
+  }
+
+  // ---------- modification de la liste ----------
+  $("btnEdition").addEventListener("click", function () {
+    var on = document.body.classList.toggle("edition");
+    this.textContent = on ? "Terminé" : "Modifier";
+  });
+
+  function retirer(id) {
+    var s = stations.find(function (x) { return x.id === id; });
+    if (!s || !confirm("Retirer " + s.nom + " ?")) return;
+    if (courante && courante.id === id) { arreter(); courante = null; }
+    stations = stations.filter(function (x) { return x.id !== id; });
+    ecrire(CLE_LISTE, stations); dessiner();
+  }
+
+  function ouvrirPanneau() { $("panneau").classList.add("ouvert"); setTimeout(function () { $("champ").focus(); }, 50); }
+  $("btnFermer").addEventListener("click", function () { $("panneau").classList.remove("ouvert"); });
+  $("panneau").addEventListener("click", function (e) { if (e.target === this) this.classList.remove("ouvert"); });
+
+  var attenteSaisie = null;
+  $("champ").addEventListener("input", function () {
+    var q = this.value.trim(); clearTimeout(attenteSaisie);
+    var zone = $("resultats");
+    if (q.length < 3) { zone.innerHTML = '<div class="msg">Tape au moins 3 lettres.</div>'; return; }
+    attenteSaisie = setTimeout(function () {
+      zone.innerHTML = '<div class="msg">Recherche…</div>';
+      rechercher(q, 25).then(function (l) {
+        if (!l.length) { zone.innerHTML = '<div class="msg">Rien trouvé.</div>'; return; }
+        zone.innerHTML = "";
+        l.forEach(function (r) {
+          var d = document.createElement("div"); d.className = "res";
+          d.innerHTML = '<div class="n"><b></b><small></small></div><button class="essai">Écouter</button><button class="plus">Ajouter</button>';
+          d.querySelector("b").textContent = r.nom;
+          d.querySelector("small").textContent = [r.pays, r.codec, r.debit ? r.debit + " kb/s" : ""].filter(Boolean).join(" · ");
+          d.querySelector(".essai").addEventListener("click", function () {
+            lancer({ id: "essai", nom: r.nom, couleur: couleurDe(r.nom), flux: [r.url] });
+          });
+          d.querySelector(".plus").addEventListener("click", function () {
+            var id = "p" + Date.now().toString(36);
+            stations.push({ id: id, nom: r.nom, sigle: sigleDe(r.nom), couleur: couleurDe(r.nom), flux: [r.url], cherche: r.nom });
+            ecrire(CLE_LISTE, stations); dessiner(); toast(r.nom + " ajoutée");
+          });
+          zone.appendChild(d);
+        });
+      }).catch(function () { zone.innerHTML = '<div class="msg">Annuaire injoignable pour le moment.</div>'; });
+    }, 400);
+  });
+
+  // ---------- démarrage ----------
+  var fav = document.createElement("link"); fav.rel = "icon"; fav.href = $("icone").href; document.head.appendChild(fav);
+  dessiner();
+  var derniere = lire(CLE_DERNIERE, null);
+  if (derniere) {
+    var s = stations.find(function (x) { return x.id === derniere; });
+    if (s) { courante = s; marquer(); }   // affichée en pause : un appui suffit pour reprendre
+  }
+})();
+</script>
+</body>
+</html>
