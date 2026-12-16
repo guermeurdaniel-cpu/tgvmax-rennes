@@ -139,7 +139,11 @@
     { id: "tsf",      nom: "TSF Jazz",       sigle: "TSF",   couleur: "#d4462e", cherche: "TSF Jazz",
       flux: ["https://tsfjazz.ice.infomaniak.ch/tsfjazz-high.mp3"] },
     { id: "nostalgie",nom: "Nostalgie",      sigle: "Nost.", couleur: "#c4122f", cherche: "Nostalgie",
-      flux: ["https://scdn.nrjaudio.fm/adwz2/fr/30601/mp3_128.mp3"] }
+      flux: ["https://scdn.nrjaudio.fm/adwz2/fr/30601/mp3_128.mp3"] },
+    { id: "rtl2",     nom: "RTL2",           sigle: "RTL2",  couleur: "#2b2b2b", cherche: "RTL2",
+      flux: ["https://streamer-02.rtl.fr/rtl2-1-44-128", "https://streamer-03.rtl.fr/rtl2-1-44-128"] },
+    { id: "ouifm",    nom: "Oui FM",         sigle: "OUI",   couleur: "#e4002b", cherche: "Oui FM",
+      flux: ["https://ouifm.ice.infomaniak.ch/ouifm-high.mp3"] }
   ];
 
   var CLE_LISTE = "radio.liste.v1", CLE_RESOLU = "radio.resolu.v1", CLE_DERNIERE = "radio.derniere.v1";
@@ -153,6 +157,16 @@
   function ecrire(cle, val) { try { localStorage.setItem(cle, JSON.stringify(val)); } catch (e) {} }
 
   var stations = lire(CLE_LISTE, null) || DEPART.slice();
+  // radios ajoutées à la liste de départ après coup : on les propose une fois, même si la liste a été modifiée
+  var CLE_VUS = "radio.vus.v1", vus = lire(CLE_VUS, null);
+  if (!vus && lire(CLE_LISTE, null)) vus = ["inter","info","culture","musique","fip","fipjazz","mouv","rtl","europe1","rmc","bfmbiz","classique","tsf","nostalgie"];   // liste de la première version
+  if (vus) {
+    DEPART.forEach(function (d) {
+      if (vus.indexOf(d.id) < 0 && !stations.some(function (s) { return s.id === d.id; })) stations.push(d);
+    });
+    ecrire(CLE_LISTE, stations);
+  }
+  ecrire(CLE_VUS, DEPART.map(function (d) { return d.id; }));
   var resolu = lire(CLE_RESOLU, {});     // id -> adresse trouvée dans l'annuaire
   var audio = document.getElementById("audio");
   var grille = document.getElementById("grille");
